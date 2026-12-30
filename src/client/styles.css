@@ -19,7 +19,7 @@
 
 /* ── Shared ─────────────────────────────────────────────────────────────── */
 
-.harness-mark { width: 26px; height: 26px; flex: 0 0 auto; display: inline-grid; place-items: center; color: var(--lavender); border: 1px solid color-mix(in srgb, currentColor 32%, var(--surface-1)); border-radius: 8px; background: var(--base); box-shadow: var(--shadow-mark); }
+.harness-mark { width: 26px; height: 26px; flex: 0 0 auto; display: inline-grid; place-items: center; color: var(--lavender); border: 1px solid color-mix(in srgb, currentColor 32%, var(--surface-1)); border-radius: 8px; background: var(--base); box-shadow: var(--neu-raised-sm); }
 .harness-cursor { color: var(--mauve); }
 .harness-claudeAgent { color: var(--pink); }
 .harness-opencode { color: var(--green); }
@@ -87,9 +87,9 @@
 /* ── Race options (segmented + presets) ─────────────────────────────────── */
 
 .race-options { display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; align-items: end; }
-.segmented [aria-pressed="true"] svg { color: var(--mauve); }
+.segmented [aria-pressed="true"] svg { color: inherit; }
 .radio-mark { width: 14px; height: 14px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid currentColor; border-radius: 50%; box-shadow: var(--neu-inset-soft); }
-.radio-mark span { width: 7px; height: 7px; border-radius: 50%; background: var(--mauve); }
+.radio-mark span { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 
 /* ── Race ───────────────────────────────────────────────────────────────── */
 

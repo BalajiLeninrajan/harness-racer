@@ -60,7 +60,7 @@ export function SetupPage({
                   </div>
                 ))}
               </div>
-              {competitors.length < 6 && <button key="add-model" className="btn btn-ghost is-dashed is-lg cn-w-full cn-mt-8" onClick={onAddCompetitor}><Plus size={17} /> Add model</button>}
+              {competitors.length < 6 && <button key="add-model" className="btn btn-ghost is-slot is-lg cn-w-full cn-mt-8" onClick={onAddCompetitor}><Plus size={17} /> Add model</button>}
             </div>
           )}
 

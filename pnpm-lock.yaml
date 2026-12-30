@@ -58,8 +58,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.2(vite@8.0.13(@types/node@22.19.19)(esbuild@0.27.3)(jiti@2.7.0)(terser@5.49.0)(tsx@4.23.0))
       catppuccin-neu:
-        specifier: github:BalajiLeninrajan/catppuccin-neu#v2.0.1
-        version: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98
+        specifier: github:BalajiLeninrajan/catppuccin-neu#v3.0.0
+        version: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119
       tsup:
         specifier: ^8.5.1
         version: 8.5.1(jiti@2.7.0)(postcss@8.5.16)(tsx@4.23.0)(typescript@5.9.3)
@@ -907,9 +907,9 @@ packages:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
 
-  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98:
-    resolution: {gitHosted: true, integrity: sha512-gQgRo0rm796UeNisYQMmg/72er8UZ6uy5sWOLjNxNXkSu9hh/njbrEFWfDY5dqFjs9ScL77xbJ1otHwbqV7KZg==, tarball: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98}
-    version: 2.0.1
+  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119:
+    resolution: {gitHosted: true, integrity: sha512-FJHbw5VeYAoFpgpuIjKki49VBK4dFLNm9hk+b2T4c0BwgHMC6AxOk+0MSy3lPq2nrpTG5VzdrRNKHYaoWP732w==, tarball: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119}
+    version: 3.0.0
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2468,7 +2468,7 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
 
-  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98: {}
+  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119: {}
 
   chai@6.2.2: {}
 
